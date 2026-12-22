@@ -23,7 +23,7 @@ pytz==2017.2
 six==1.10.0
 SQLAlchemy==1.1.9
 sqlalchemy-migrate==0.11.0
-sqlparse==0.2.3
+sqlparse==0.6.1
 Tempita==0.5.2
 Werkzeug==0.12.1
 Whoosh==2.7.4
